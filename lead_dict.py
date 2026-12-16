@@ -5,9 +5,9 @@ leads = [
 ]
 
 for lead in leads:
-    if lead["urgency"]. lower() == "high":
+    if lead["urgency"].lower() == "high":
         urgency_points = 80
-    elif lead["urgency"]. lower() == "medium":
+    elif lead["urgency"].lower() == "medium":
         urgency_points = 60
     else:
         urgency_points = 40
