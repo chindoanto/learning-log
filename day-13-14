@@ -1,0 +1,5 @@
+# Days 13 and 14
+
+Learned: a function takes an input and returns an answer. Check the strictest rule first. .strip() removes spaces and len() counts characters.
+Broke: ran test calls without the function in the program (NameError). Also my first categorise had a gap for scores like 69.5.
+Fixed: put the function above the tests, and used >= 70, then >= 40, then else.
