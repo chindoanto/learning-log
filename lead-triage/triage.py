@@ -81,6 +81,10 @@ def main():
         return
 
     score = data["score"]
+
+    if len(enquiry.split()) < 3:
+        score = min(score, 39)
+
     category = categorise(score)
 
     print("Score:", score)
@@ -96,4 +100,5 @@ def main():
         print("Reply rejected. Nothing sent.")
 
 
-main()
+if __name__ == "__main__":
+    main()
